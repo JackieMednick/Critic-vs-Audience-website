@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sci-Fi Genre</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="scifi-page">
+
+<a href="index.html" class="back-button">Back To Home Page</a>
+
+<section class="scifi-intro">
+  <video id="scifiTitleVideo" autoplay muted playsinline>
+    <source src="videos/sf.MOV" type="video/quicktime">
+  </video>
+</section>
+
+<section class="scifi-scrolly">
+
+  <div class="scifi-sticky-left">
+    <img src="videos/sv.MOV" alt="Sci-Fi Left Visual">
+  </div>
+
+  <div class="scifi-steps">
+
+    <div class="step">
+      <div class="text-card">
+        <h2>Message 1</h2>
+        <p>
+          For science fiction films, ratings are generally more balanced out between audience and critics. 
+          Overall, audiences tend to rate slightly higher than critics, with audiences rating from about 60%-95% 
+          and critics rating between 55%-90%.
+        </p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="text-card">
+        <h2>Message 2</h2>
+        <p>
+          Science fiction is one of the broadest genres, which is why ratings vary so much.
+            Critics tend to look for originality and consistency in worldbuilding, especially
+             when it comes to time travel and dystopian societies. Audience members, on the other hand,
+              focus more on how immersed they feel and the visuals/excitement of the worlds and stories.
+               Because of this, audiences tend to favour space operas and space westerns, while critics
+                rate cyberpunk and dystopian films higher, due to their social and philosophical themes.
+        </p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="text-card">
+        <h2>Message 3</h2>
+        <p>
+          One of the biggest factors in science fiction movie ratings is how well the film balances ideas with
+           entertainment. Time travel in particular is one of the most split genres, specifically because audiences
+            love excitement and twists, while critics focus on logic and plot consistency. Cyberpunk films are split
+             as well, with a slight lean towards higher critic ratings, due to their dense and dark themes, which can
+              be more critically appreciated. Space operas and space westerns are usually more audience-driven, 
+              focusing more on adventure and emotional engagement, rather than a strict narrative. 
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="scifi-sticky-right">
+    <img src="videos/sv2.MOV" alt="Sci-Fi Right Visual">
+  </div>
+
+</section>
+
+<section class="chart-section">
+  <h2>
+    <span class="critic-text">Critic</span> vs 
+    <span class="audience-text">Audience</span> Ratings
+  </h2>
+  <div id="scifiChart"></div>
+</section>
+
+<div id="barTooltip" class="bar-tooltip"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

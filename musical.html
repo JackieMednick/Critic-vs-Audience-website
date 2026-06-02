@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Musical Genre</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="musical-page">
+
+  <a href="index.html" class="back-button">Back To Home Page</a>
+
+  <section class="musical-intro">
+    <div class="title-video-wrapper">
+      <video id="musicalTitleVideo" autoplay muted playsinline>
+        <source src="videos/Musical.mov" type="video/quicktime">
+      </video>
+    </div>
+  </section>
+
+  <main class="musical-content">
+    <section class="act act-left">
+      <div class="act-media">
+        <img src="images/Act1.jpg">
+      </div>
+      <div class="act-text">
+        <h2>Act I — The Basics</h2>
+        <p>For movie musicals, the difference between critic and audience ratings is generally more predictable than 
+          in other genres. Overall, audience members rate movie musicals slightly higher than critics do. This is
+          because movie musicals are often focused on entertainment, emotional expression, and spectacle, all of 
+          which audiences prefer in movies. Ratings usually overlap with critics, who rate around 55%-85%, while 
+          audience members stick from 60%-90%, with exceptions of course. </p>
+      </div>
+    </section>
+
+    <section class="act act-right">
+      <div class="act-text">
+        <h2>Act II — The Emotion</h2>
+        <p>Audiences usually rate jukebox and biopic musicals higher, since there is an already established sense of 
+          familiarity, which critics tend to find is weaker storytelling. Traditional and animated musicals are the 
+          most common ground between the two. Both generally rate them highly because of their musical integration 
+          and strong storytelling. Musical fantasy films are usually the most unpredictable. Ratings always change 
+          depending on the style and how well the narrative is told.</p>
+      </div>
+      <div class="act-media">
+        <img src="videos/Act2.MOV">
+      </div>
+    </section>
+
+    <section class="act act-left">
+      <div class="act-media">
+        <img src="videos/Act3.MOV">
+      </div>
+      <div class="act-text">
+        <h2>Act III — The Audience Experience</h2>
+        <p>Audiences who watch movie musicals are often already fans, and in fact, musicals have one of the biggest
+           cult followings of any genre ever. Therefore, their ratings are more positive than negative. That, along
+            with the fact that movie musicals are experience-driven, explains the gaps between the ratings. While
+             audiences are captivated by the music, choreography, and emotions, critics focus on the pacing, thematic
+              depth, and narrative, taking them away from what the audience gives high ratings for. 
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <section class="chart-section">
+    <h2>
+      <span class="critic-text">Critic</span> vs 
+      <span class="audience-text">Audience</span> Ratings
+    </h2>
+    <div id="musicalChart"></div>
+  </section>
+
+  <div id="barTooltip" class="bar-tooltip"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

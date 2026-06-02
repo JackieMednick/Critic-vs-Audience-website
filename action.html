@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Action Genre</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+
+<div id="barTooltip" class="bar-tooltip"></div>
+<body class="action-page">
+
+  <a href="index.html" class="back-button">Back To Home Page</a>
+
+  <section class="action-intro">
+    <video autoplay muted playsinline>
+      <source src="videos/action.MOV" type="video/quicktime">
+    </video>
+  </section>
+
+  <main class="action-scrolly">
+
+    <div class="action-side left">
+
+      <div class="flip-image">
+        <img src="images/aa2.jpg" class="active">
+        <img src="images/action1b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="gifs/ag1.gif" class="active">
+        <img src="images/action2b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="images/aa4.jpg" class="active">
+        <img src="images/action3b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="gifs/ag2.gif" class="active">
+        <img src="images/action4b.jpg">
+      </div>
+
+    </div>
+
+    <div class="action-steps">
+
+      <div class="step">
+        <p>
+          For action films, ratings tend to vary much more than in other genres. Audiences usually rate action films
+           higher than critics, especially because most action films focus on visual engagement, intensity, and 
+           spectacle. Critics usually rate from 55% to 85%, while audiences rate from 60% to 90%, all of which depends
+            very much on the specific genre of action. 
+        </p>
+      </div>
+
+      <div class="step">
+        <p>
+          Superhero movies account for 40% to 50% of the highest-grossing releases from major studios. Just like
+           musicals, superhero movies have a cult-like following, which, combined with long-running franchises,
+            has made superhero movies one of the most influential and successful subgenres of action cinema.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="action-side right">
+
+      <div class="flip-image">
+        <img src="images/aa1.jpg" class="active">
+        <img src="images/action5b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="gifs/ag3.gif" class="active">
+        <img src="images/action6b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="images/aa3.jpg" class="active">
+        <img src="images/action7b.jpg">
+      </div>
+
+      <div class="flip-image">
+        <img src="gifs/ag4.gif" class="active">
+        <img src="images/action8b.jpg">
+      </div>
+
+    </div>
+
+  </main>
+
+  <section class="chart-section">
+    <h2>
+      <span class="critic-text">Critic</span> vs 
+      <span class="audience-text">Audience</span> Ratings
+    </h2>
+    <div id="actionChart"></div>
+  </section>
+
+  <script>
+    document.querySelectorAll(".flip-image").forEach(container => {
+      const images = container.querySelectorAll("img");
+
+      container.addEventListener("click", () => {
+        images.forEach(img => img.classList.toggle("active"));
+      });
+    });
+  </script>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

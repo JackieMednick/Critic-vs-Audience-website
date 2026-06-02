@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Horror</title>
+
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="horror-page">
+
+  <a href="index.html" class="back-button">Back To Home Page</a>
+
+  <section class="horror-intro">
+    <div class="title-video-wrapper">
+      <video id="horrorTitleVideo" autoplay muted playsinline>
+        <source src="videos/Horror.mov" type="video/quicktime">
+      </video>
+    </div>
+  </section>
+
+  <main class="horror-content">
+
+    <section class="genre-scrolly">
+
+      <div class="scrolly-sticky">
+        <video class="story-video active" autoplay muted loop playsinline>
+          <source src="videos/horror2.mov" type="video/quicktime">
+        </video>
+      </div>
+
+      <div class="scrolly-steps">
+
+        <div class="step">
+          <p>
+            When it comes to Horror movies, it is a bit complicated. 
+            Head-on, audience members tend to rate horror higher overall, but it might not come across that way. 
+            To sum it up, audience members rate from about 35%-85%, while critics rate from 40%-80%.
+             So, while on reviews it might not look like it, the audience has a wider scale of ratings, 
+             giving horror higher ratings.
+          </p>
+        </div>
+
+        <div class="step">
+          <p>
+            Critics look for originality, acting depth, narrative structure, etc, 
+            while audience members look for entertainment and ask themselves, “Was it scary?” “Was it fun?” 
+            “Was I on the edge of my seat?" Because of this, audience members lean towards slasher while 
+            critics prefer arthouse and found-footage horror. In the midst of this, however, is creature horror, 
+            which, out of all the genres, has the most mixed ratings. Creature horror simultaneously is a horror film,
+             a visual effects showcase, and a story-driven piece. All of which audience members and critics can never 
+             agree on. 
+          </p>
+        </div>
+
+        <div class="step">
+          <p>
+            Many horror films rely on jump scares, twists, and tension, which usually hit harder for first-time 
+            viewers. Because of this, critics, who watch many horror films a year, focus more on themes, 
+            effectiveness, etc. This is why there are certain films that are extremely popular with audience 
+            members but receive low ratings from critics.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="chart-section">
+      <h2>
+        <span class="critic-text">Critic</span> vs 
+        <span class="audience-text">Audience</span> Ratings
+      </h2>
+      <div id="horrorChart"></div>
+    </section>
+
+  </main>
+
+  <div id="barTooltip" class="bar-tooltip"></div>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

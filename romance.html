@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Romance Genre</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body class="romance-page">
+
+  <a href="index.html" class="back-button">Back To Home Page</a>
+
+
+  <section class="romance-intro">
+    <video autoplay muted loop playsinline>
+      <source src="videos/R.mov" type="video/quicktime">
+    </video>
+  </section>
+
+  <section class="romance-act">
+
+    <div class="act-media">
+      <video autoplay muted loop playsinline>
+        <source src="videos/ll1v.mp4" type="video/quicktime">
+      </video>
+    </div>
+
+    <div class="act-text">
+      <h2>First Love</h2>
+      <p>
+        For romance films, ratings are somewhat balanced between audiences and critics,
+        with a slight lean towards audiences. Critics tend to rate from 55%-95%, while
+        audiences rate from 65%-100%. Romance films rely heavily on emotional connection
+        and character chemistry, which audiences often respond to more strongly than critics.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="romance-act">
+
+    <div class="act-media">
+      <img src="images/rpc.jpg" alt="pie chart">
+    </div>
+
+    <div class="act-text">
+      <h2>Second Love</h2>
+      <p>
+        Romance is a broad genre, but all romance movies share themes of emotion, development,
+        and resolution. Audiences tend to connect more with chemistry and emotional storytelling,
+        while critics focus more on structure and dialogue quality. This creates the rating gap
+        seen in many romantic comedies and teen romance films.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="chart-section">
+    <h2>
+      <span class="critic-text">Critic</span> vs 
+      <span class="audience-text">Audience</span> Ratings
+    </h2>
+    <div id="romanceChart"></div>
+  </section>
+
+  <div id="barTooltip" class="bar-tooltip"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

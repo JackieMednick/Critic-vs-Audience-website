@@ -443,7 +443,7 @@ body.hub-active {
 
 body.critics-page {
   position: relative;
-  background: black;
+  background: rgb(255, 255, 255);
   overflow-x: hidden;
 }
 
@@ -725,6 +725,12 @@ body.scifi-page {
   border-radius: 16px;
   opacity: 0.9;
   box-shadow: 0 0 35px rgba(0, 245, 255, 0.2);
+}
+
+body.romance-page {
+  background: radial-gradient(circle at top, #120008, #000000);
+  color: white;
+  overflow-x: hidden;
 }
 
 .romance-intro {
